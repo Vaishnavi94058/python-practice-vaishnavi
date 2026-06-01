@@ -1,0 +1,16 @@
+num1= float(input("enter first number:"))
+num2= float(input("enter second number:"))
+op= input("enter operator(+,-,*,/):")
+if op=="+":
+    print("result:",num1+num2)
+elif op=="-":
+    print("result:",num1-num2)
+elif op=="*":
+    print("result:",num1*num2)
+elif op=="/":
+    if num1!=0:
+        print("result:",num1/num2)
+    else:
+        print("error: cannot divide by zero")
+else:
+    print("invalid operator")
